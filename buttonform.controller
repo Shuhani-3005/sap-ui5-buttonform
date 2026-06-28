@@ -1,0 +1,21 @@
+sap.ui.define([
+    "sap/ui/core/mvc/Controller",
+    "sap/m/MessageToast"
+], (Controller,MessageToast) => {
+    "use strict";
+
+    return Controller.extend("buttonform.controller.View1", {
+        onInit() {
+        },
+        onclick:function(){
+            var name= this.getView().byId("n").getValue();
+            var email= this.getView().byId("e").getValue();
+            var msg="Name:"+name+"\nEmail:"+email;
+            MessageToast.show(msg);
+
+        },
+        onPress:function(){
+            MessageToast.show("Button was pressed");
+        }
+    });
+});

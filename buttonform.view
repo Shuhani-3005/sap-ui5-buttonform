@@ -1,0 +1,42 @@
+<mvc:View xmlns:form="sap.ui.layout.form" controllerName="buttonform.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Button text="Click me" press="onPress"></Button>
+
+    <form:SimpleForm >
+    <Label text="Name"></Label>
+    <Input placeholder="enter name" id="n"></Input>
+    <Label text="Email"></Label>
+    <Input placeholder="enter email" id="e"></Input>
+    <Button text="Submit" press="onclick"></Button>
+    </form:SimpleForm>
+
+    <Table headerText="Table">
+    <columns>
+    <Column> <Text text="Name"></Text> </Column>
+    <Column > <Text text="ID"></Text> </Column>
+    </columns>
+    <items>
+    <ColumnListItem >
+    <cells>
+    <Text text="Shuhani" />
+    <Text text="1"/>
+    </cells>
+    </ColumnListItem>
+    <ColumnListItem >
+    <cells>
+    <Text text="Shuhani" />
+    <Text text="1"/>
+    </cells>
+    </ColumnListItem>
+    </items>
+    </Table>
+
+    <List headerText="List">
+    <StandardListItem title="books" description="2"/>
+    <StandardListItem title="books" description="2"/>
+    </List>
+
+    </Page>
+</mvc:View>
